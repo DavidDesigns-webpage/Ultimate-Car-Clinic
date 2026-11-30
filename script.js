@@ -1,0 +1,2 @@
+var r=document.getElementById('rng'),t=document.getElementById('top-img'),b=document.getElementById('bar');
+r.addEventListener('input',function(){t.style.clipPath='inset(0 '+(100-r.value)+'% 0 0)';b.style.left=r.value+'%'});
